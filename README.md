@@ -21,5 +21,7 @@ the C++ code is already compiled via pyinstaller so nothing external is needed.
 
 Anw that's all for this scanner this is one of my larger projects i am working on(in cybersec projects field) and hope to make this a Officialsoftware(wont happen)
 
+~Kev1inmates
+
 
 
